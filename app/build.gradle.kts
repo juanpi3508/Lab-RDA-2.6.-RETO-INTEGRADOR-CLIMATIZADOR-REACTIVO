@@ -5,23 +5,30 @@ plugins {
 }
 
 android {
-// Bloqueamos a la API 36 definida para el curso
+    namespace = "com.example.template"
+
+    // Bloqueamos a la API 36 definida para el curso
     compileSdk = 36
+
     defaultConfig {
-// MinSdk 26 asegura compatibilidad con el 90% del mercado actual
+        // MinSdk 26 asegura compatibilidad con el 90% del mercado actual
+        applicationId = "com.example.template"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
     }
+
     compileOptions {
-// Forzamos Java 21 para evitar errores de bytecode
+        // Forzamos Java 21 para evitar errores de bytecode
         sourceCompatibility = JavaVersion.VERSION_21
         targetCompatibility = JavaVersion.VERSION_21
     }
+
     kotlinOptions {
         jvmTarget = "21"
     }
+
     buildFeatures {
         compose = true
     }
